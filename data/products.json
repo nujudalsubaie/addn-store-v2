@@ -1,0 +1,10 @@
+[
+    { "id": 1, "name": "Wireless Headphones", "category": "Electronics", "price": 59.99, "image": "data/1.jpg" },
+    { "id": 2, "name": "Running Shoes",       "category": "Footwear",    "price": 79.99, "image": "data/2.jpg" },
+    { "id": 3, "name": "Coffee Maker",        "category": "Kitchen",     "price": 44.99, "image": "data/3.jpg" },
+    { "id": 4, "name": "Backpack",            "category": "Bags",        "price": 34.99, "image": "data/4.jpg" },
+    { "id": 5, "name": "Sunglasses",          "category": "Accessories", "price": 24.99, "image": "data/5.jpg" },
+    { "id": 6, "name": "Yoga Mat",            "category": "Sports",      "price": 19.99, "image": "data/6.jpg" },
+    { "id": 7, "name": "Smart Watch",         "category": "Electronics", "price": 129.99, "image": "data/7.jpg" },
+    { "id": 8, "name": "Desk Lamp",           "category": "Home",        "price": 29.99, "image": "data/8.jpg" }
+]
